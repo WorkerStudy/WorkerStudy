@@ -1,5 +1,15 @@
 ## Hi there 👋
+### 🛠 Технологический стек
 
+| Категория | Технологии |
+|-----------|------------|
+| **Languages** | ![C++](https://img.shields.io/badge/C++-00599C?style=flat&logo=c%2B%2B&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white) ![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat&logo=dart&logoColor=white) |
+| **Frameworks** | ![Qt](https://img.shields.io/badge/Qt-41CD52?style=flat&logo=qt&logoColor=white) ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat&logo=flutter&logoColor=white) |
+| **Industrial** | Modbus TCP/RTU, MQTT, OPC UA (basic) |
+| **Tools** | ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white) ![CMake](https://img.shields.io/badge/CMake-064F8C?style=flat&logo=cmake&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black) |
+| **Databases** | SQLite, PostgreSQL, MongoDB |
+
+---
 <!--
 **WorkerStudy/WorkerStudy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
